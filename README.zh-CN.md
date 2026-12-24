@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文**
 
-从 Obsidian 选取笔记，发布到 GitHub 内容分支。[Postly](https://github.com/turlamai/postly) 根据该分支构建公开站点。
+从 Obsidian 选取笔记，发布到 GitHub 内容分支。[Postly](https://github.com/turlamai-labs/postly) 根据该分支构建公开站点。
 
 ## 安装
 
-从 [GitHub Releases](https://github.com/turlamai/obsidian-postly/releases) 下载 `main.js` 和 `manifest.json`，放进笔记库的 `.obsidian/plugins/postly-publisher/`。重新加载 Obsidian，在第三方插件中启用 **Postly**。插件 ID 为 `postly-publisher`。
+从 [GitHub Releases](https://github.com/turlamai-labs/obsidian-postly/releases) 下载 `main.js` 和 `manifest.json`，放进笔记库的 `.obsidian/plugins/postly-publisher/`。重新加载 Obsidian，在第三方插件中启用 **Postly**。插件 ID 为 `postly-publisher`。
 
 ## 配置
 

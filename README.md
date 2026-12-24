@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-Publish selected notes from Obsidian to a GitHub content branch. [Postly](https://github.com/turlamai/postly) builds the public site from that branch.
+Publish selected notes from Obsidian to a GitHub content branch. [Postly](https://github.com/turlamai-labs/postly) builds the public site from that branch.
 
 ## Install
 
-Download `main.js` and `manifest.json` from [GitHub Releases](https://github.com/turlamai/obsidian-postly/releases). Copy both into `.obsidian/plugins/postly-publisher/` in your vault. Reload Obsidian and enable **Postly** under Community plugins. The plugin ID is `postly-publisher`.
+Download `main.js` and `manifest.json` from [GitHub Releases](https://github.com/turlamai-labs/obsidian-postly/releases). Copy both into `.obsidian/plugins/postly-publisher/` in your vault. Reload Obsidian and enable **Postly** under Community plugins. The plugin ID is `postly-publisher`.
 
 ## Configure
 
